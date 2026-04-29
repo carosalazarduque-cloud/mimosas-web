@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mimosas - E-Commerce de Cuidado Personal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="#inicio">
+                    <img src="assets/Logo.png" alt="Mimosas Logo" class="logo-img">
+                </a>
+            </div>
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <div class="header-socials">
+                <a href="#" id="head-instagram" target="_blank" class="social-icon">IG</a>
+                <a href="#" id="head-tiktok" target="_blank" class="social-icon">TK</a>
+                <a href="#" id="head-whatsapp" target="_blank" class="social-icon btn-small">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <h1>Tu belleza, nuestra prioridad</h1>
+                <p>Descubre nuestra exclusiva selección de productos de cuidado personal y maquillaje. Minimalismo, calidad y los mejores precios para ti.</p>
+                <a href="#catalogo" class="btn btn-primary">Comprar Ahora</a>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Productos Destacados</h2>
+                    <p class="section-subtitle">Lo más nuevo en Mimosas</p>
+                </div>
+                <div class="product-grid" id="product-grid">
+                    <!-- Los productos se cargarán dinámicamente aquí desde app.js -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/Logo.png" alt="Mimosas" class="footer-logo">
+                <p>Tu tienda de aseo personal y maquillaje, ahora más cerca de ti.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Atención al Cliente</h4>
+                <p id="foot-address">Cra. 53a #45-114, La Candelaria, Medellín</p>
+                <p id="foot-hours">Lunes a Sábado: 9am - 7pm</p>
+            </div>
+            <div class="footer-social">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="#" id="foot-instagram" target="_blank">Instagram</a>
+                    <a href="#" id="foot-tiktok" target="_blank">TikTok</a>
+                    <a href="#" id="foot-whatsapp" target="_blank">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mimosas. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="datos.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
